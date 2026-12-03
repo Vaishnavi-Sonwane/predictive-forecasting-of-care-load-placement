@@ -16,6 +16,8 @@ A reproducible decision-support prototype for exploring short-term UAC care-load
 - GitHub repository: https://github.com/Vaishnavi-Sonwane/predictive-forecasting-of-care-load-placement
 - Research paper: https://github.com/Vaishnavi-Sonwane/predictive-forecasting-of-care-load-placement/blob/main/outputs/research_paper.md
 - Live dashboard: https://uac-care-load-forecast.streamlit.app/
+- Project explanation video: https://github.com/Vaishnavi-Sonwane/predictive-forecasting-of-care-load-placement/releases/download/submission-videos-2026/project_explanation_video.mp4
+- Internship experience & feedback video: https://github.com/Vaishnavi-Sonwane/predictive-forecasting-of-care-load-placement/releases/download/submission-videos-2026/internship_experience_feedback_video.mp4
 
 ## Run locally
 
