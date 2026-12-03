@@ -7,13 +7,13 @@ The submission page requires five HTTPS URLs. The repository, paper, and live da
 | GitHub Repository Link | Published | https://github.com/Vaishnavi-Sonwane/predictive-forecasting-of-care-load-placement |
 | Research Paper Link | Published in the repository | https://github.com/Vaishnavi-Sonwane/predictive-forecasting-of-care-load-placement/blob/main/outputs/research_paper.md |
 | Deployed Project Link | Published and opened successfully | https://uac-care-load-forecast.streamlit.app/ |
-| Project Explanation Video Link | Not recorded | Record a walkthrough, then provide its HTTPS link. A draft script is in `video_scripts.md`. |
-| Internship Experience & Feedback Video Link | Not recorded | Record truthful first-person feedback about your own experience, then provide its HTTPS link. Use the prompts in `video_scripts.md`. |
+| Project Explanation Video Link | Published in the repository | https://github.com/Vaishnavi-Sonwane/predictive-forecasting-of-care-load-placement/blob/main/outputs/project_explanation_video.mp4 |
+| Internship Experience & Feedback Video Link | Published in the repository | https://github.com/Vaishnavi-Sonwane/predictive-forecasting-of-care-load-placement/blob/main/outputs/internship_experience_feedback_video.mp4 |
 
 ## Before entering the URLs
 
-1. Record and upload both videos to a service that provides public HTTPS links.
+1. Review all five URLs before entering them into the submission form.
 2. Refresh the CSV before recording a current forecast demonstration.
-3. Review all five URLs in the form, then submit the form yourself or explicitly authorize submission after review.
+3. Submit the form yourself after reviewing the links.
 
 The currently supplied data ends 21 December 2025, so refresh the data before recording a current forecast demonstration.
